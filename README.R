@@ -1,4 +1,4 @@
-
+```r
 #1
 setwd("/Users/yunablum")
 
@@ -17,3 +17,4 @@ result <- apply(data, 1, function(x){t.test(x~group)$p.value})
 
 #5
 p.adjust(result, method = "BH")
+```
